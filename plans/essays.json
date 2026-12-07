@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "name": "Essay a Week",
+  "shelf": "Scholar Shelf",
+  "ages": "13 and up",
+  "order_note": "Weeks are in mixed order (persuasive, reflective, compare, repeating). Choosing one essay type sends that type's 8 weeks first, then the other 16 in mixed order.",
+  "length_goals": {
+   "300": "about 3 paragraphs: opening with your main idea, one body paragraph, closing",
+   "500": "about 5 paragraphs: opening, three body paragraphs, closing",
+   "800": "about 6 or 7 paragraphs: opening, four or five body paragraphs, closing"
+  },
+  "outline": {
+   "persuasive": [
+    "Your claim, in one sentence you could defend.",
+    "Three reasons, one per body paragraph.",
+    "One example or piece of evidence for each reason.",
+    "The best point against you, and your answer to it.",
+    "A closing that says why the claim matters."
+   ],
+   "reflective": [
+    "The moment: where, when and who, in one or two sentences.",
+    "What happened, in order, with one vivid detail.",
+    "What you felt or thought then.",
+    "What you think now, and why it changed.",
+    "A closing line that looks ahead."
+   ],
+   "compare": [
+    "Your thesis: how the two writers' ideas relate, and where you stand.",
+    "Point 1: what both writers say, with a short quote from each.",
+    "Point 2: where they differ, with a short quote from each.",
+    "Your own view, tested on one real example.",
+    "A closing that answers the prompt's question directly."
+   ]
+  },
+  "checkin": [
+   "How far did you get: outline, part of a draft, a full draft, or not started?",
+   "Paste a paragraph you want feedback on, or tell me where you're stuck.",
+   "About how many words do you have so far?"
+  ],
+  "revision": {
+   "all": [
+    "Your main idea is clear in the first paragraph.",
+    "Each paragraph has one job, and its first sentence says what it is.",
+    "Every quote is copied exactly and names the writer and essay.",
+    "Sentences vary in length; read it aloud to check.",
+    "You cut words that don't add anything (very, really, just, in my opinion).",
+    "You're within about 10 percent of your length goal.",
+    "Spelling and punctuation are checked, slowly, one last time."
+   ],
+   "persuasive": [
+    "Your reasons are reasons, not repeats of the claim."
+   ],
+   "reflective": [
+    "The essay shows the experience, not only the lesson."
+   ],
+   "compare": [
+    "You compare throughout, not one writer per half."
+   ]
+  },
+  "coaching_rule": "The bot coaches and comments. It never writes the essay, a paragraph or a thesis for the writer.",
+  "sources": "Model essays: Francis Bacon, Essays (1625) and Ralph Waldo Emerson, Essays, First Series (1841), public domain, quoted word for word. Prompts and helpers are original to Omega Games.",
+  "rights": {
+   "bacon": "Project Gutenberg eBook #575, catalog record rights: Public domain in the USA. https://www.gutenberg.org/cache/epub/575/pg575.rdf",
+   "emerson": "Project Gutenberg eBook #2944, catalog record rights: Public domain in the USA. https://www.gutenberg.org/cache/epub/2944/pg2944.rdf"
+  },
+  "next_shelf": {
+   "heading": "When you want a longer read, next on the Scholar Shelf:",
+   "picks": [
+    {
+     "name": "Great Books: Reading Paths",
+     "url": "https://x.ai/bot/k232Uq3GOPgOdh63JWIWp"
+    },
+    {
+     "name": "Founders' Reading Plan",
+     "url": "https://x.ai/bot/OiJ2yft0AxrfrCdRAgFYu"
+    }
+   ]
+  },
+  "contact": "Questions or ideas? Contact Omega Games at john@playomega.games.",
+  "books": {
+   "bacon": {
+    "author": "Francis Bacon",
+    "book": "Essays or Counsels, Civil and Moral",
+    "year": "1625",
+    "gutenberg": 575,
+    "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+    "rights_url": "https://www.gutenberg.org/cache/epub/575/pg575.rdf",
+    "text_url": "https://www.gutenberg.org/cache/epub/575/pg575.txt"
+   },
+   "emerson": {
+    "author": "Ralph Waldo Emerson",
+    "book": "Essays, First Series",
+    "year": "1841",
+    "gutenberg": 2944,
+    "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+    "rights_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.rdf",
+    "text_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+   }
+  }
+ },
+ "weeks": [
+  {
+   "id": "eaw-01",
+   "week": 1,
+   "type": "persuasive",
+   "title": "Writing to learn",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Studies",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+     "plain": "Reading fills your mind, talking things over makes you quick, and writing makes you precise."
+    }
+   ],
+   "prompt": "Is writing about something the best way to really learn it? Take a side and argue it.",
+   "go_deeper": "Answer the strongest case for another way of learning (talking, doing, teaching) before you finish.",
+   "starters": [
+    "Think of one thing you only understood once you wrote it down, or one thing you learned best another way.",
+    "Which side can you give three real reasons for?"
+   ],
+   "skill": "claim and reasons",
+   "revision_extra": "Every body paragraph gives a reason that backs your claim, not just a fact about school."
+  },
+  {
+   "id": "eaw-02",
+   "week": 2,
+   "type": "reflective",
+   "title": "Trusting yourself",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Self-Reliance",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Trust thyself: every heart vibrates to that iron string.",
+     "plain": "Believe in your own judgment; everyone feels that pull inside."
+    }
+   ],
+   "prompt": "Write about a time you trusted your own judgment when other people disagreed. What happened, and what do you think about it now?",
+   "go_deeper": "End by asking whether Emerson's advice has limits, using your own story as the test.",
+   "starters": [
+    "Pick one moment, not a whole year. Where were you, and who disagreed?",
+    "What did you feel right before you decided?"
+   ],
+   "skill": "reflection on an experience",
+   "revision_extra": "The last paragraph says what you think now, not just what happened."
+  },
+  {
+   "id": "eaw-03",
+   "week": 3,
+   "type": "compare",
+   "title": "Two views of friendship",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Friendship",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "this communicating of a man's self to his friend, works two contrary effects; for it redoubleth joys, and cutteth griefs in halves.",
+     "plain": "Sharing yourself with a friend does two opposite things: it doubles your joys and cuts your sorrows in half."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Friendship",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "A friend is a person with whom I may be sincere.",
+     "plain": "A friend is someone you can be completely honest with."
+    }
+   ],
+   "prompt": "Bacon says a friend doubles your joys and halves your griefs. Emerson says a friend is someone you can be sincere with. Compare the two ideas. Which one fits your own experience better, and where do they agree?",
+   "go_deeper": "Notice what each writer leaves out, and argue whether the gap matters.",
+   "starters": [
+    "Make two columns: what Bacon thinks a friend is for, and what Emerson thinks.",
+    "Where do the columns overlap?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "Each paragraph talks about both writers, not one writer per half."
+  },
+  {
+   "id": "eaw-04",
+   "week": 4,
+   "type": "persuasive",
+   "title": "Getting even",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Revenge",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "REVENGE is a kind of wild justice; which the more man's nature runs to, the more ought law to weed it out.",
+     "plain": "Revenge is justice gone wild; the more people want it, the more the rules should stop it."
+    }
+   ],
+   "prompt": "Is it ever right to get even? Argue your position with an example from school, sports, history or a story you know.",
+   "go_deeper": "Separate revenge from fairness or accountability, and show where the line falls.",
+   "starters": [
+    "Write your answer in one sentence first: yes, no, or only when.",
+    "Which example would convince someone who disagrees with you?"
+   ],
+   "skill": "using examples as evidence",
+   "revision_extra": "Your example is explained, not just named: say how it proves your point."
+  },
+  {
+   "id": "eaw-05",
+   "week": 5,
+   "type": "reflective",
+   "title": "Strength from a setback",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Compensation",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Our strength grows out of our weakness.",
+     "plain": "The hard parts of life are where our strength comes from."
+    }
+   ],
+   "prompt": "Describe a weakness or setback that ended up making you stronger. Show the before and the after.",
+   "go_deeper": "Ask honestly whether every setback works this way, or only some.",
+   "starters": [
+    "What was the setback, in one sentence?",
+    "What can you do now that you couldn't do before?"
+   ],
+   "skill": "showing change over time",
+   "revision_extra": "A reader can see the before and the after in specific details."
+  },
+  {
+   "id": "eaw-06",
+   "week": 6,
+   "type": "compare",
+   "title": "Good times and bad times",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Adversity",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Prosperity is not without many fears and distastes; and adversity is not without comforts and hopes.",
+     "plain": "Good times come with worries, and hard times come with comforts."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Compensation",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Every excess causes a defect; every defect an excess.",
+     "plain": "Too much of something brings a lack somewhere else, and every lack brings a gain."
+    }
+   ],
+   "prompt": "Both writers say good and bad come mixed together. Compare how each one makes the point, and say which convinces you more.",
+   "go_deeper": "Test both claims against one real event and judge which holds up.",
+   "starters": [
+    "Put each quote in your own words.",
+    "Which sounds more like advice, and which sounds more like a law of nature?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "You name which writer convinces you more and give a reason."
+  },
+  {
+   "id": "eaw-07",
+   "week": 7,
+   "type": "persuasive",
+   "title": "Changing your mind",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Self-Reliance",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "A foolish consistency is the hobgoblin of little minds",
+     "plain": "Sticking to an old opinion just to look consistent is a small-minded habit."
+    }
+   ],
+   "prompt": "Is changing your mind a strength or a weakness? Take a side and argue it.",
+   "go_deeper": "Explain the difference between a foolish consistency and a wise one.",
+   "starters": [
+    "Think of someone (real or in a book) who changed their mind. Was it good?",
+    "What would the other side say?"
+   ],
+   "skill": "answering the other side",
+   "revision_extra": "One paragraph answers the strongest point against you."
+  },
+  {
+   "id": "eaw-08",
+   "week": 8,
+   "type": "reflective",
+   "title": "A trip that taught me",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Travel",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "TRAVEL, in the younger sort, is a part of education, in the elder, a part of experience.",
+     "plain": "For young people, travel is a kind of school; for older people, it adds to what they already know."
+    }
+   ],
+   "prompt": "Write about a trip, near or far, that taught you something you couldn't have learned at home.",
+   "go_deeper": "Reflect on whether you learned it because of the place or because of who you were then.",
+   "starters": [
+    "A trip can be across town. Which one comes to mind first?",
+    "What is the one detail you still remember?"
+   ],
+   "skill": "vivid detail",
+   "revision_extra": "At least one sentence uses a sight, sound or smell from the trip."
+  },
+  {
+   "id": "eaw-09",
+   "week": 9,
+   "type": "compare",
+   "title": "Is travel worth it?",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Travel",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "He that travelleth into a country, before he hath some entrance into the language, goeth to school, and not to travel.",
+     "plain": "If you visit a country before learning some of its language, you are going to school, not just traveling."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Self-Reliance",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Travelling is a fool’s paradise.",
+     "plain": "Traveling to escape yourself doesn't work; you bring yourself along."
+    }
+   ],
+   "prompt": "Bacon treats travel as an education. Emerson calls it a fool's paradise. Compare their views and decide where you stand.",
+   "go_deeper": "Read the paragraph around Emerson's line and explain what kind of travel he is warning against.",
+   "starters": [
+    "What does each writer think travel is for?",
+    "Could they both be right about different kinds of trips?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "Your thesis says where you stand, not only how they differ."
+  },
+  {
+   "id": "eaw-10",
+   "week": 10,
+   "type": "persuasive",
+   "title": "Habits and talent",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Custom And Education",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Therefore, since custom is the principal magistrate of man's life, let men by all means endeavor, to obtain good customs.",
+     "plain": "Habit rules our lives, so we should work hard to build good habits."
+    }
+   ],
+   "prompt": "Do habits matter more than talent? Agree or disagree, and argue it.",
+   "go_deeper": "Use one example where talent clearly won, and show why your claim still stands (or change it).",
+   "starters": [
+    "Name a skill you or someone you know built by practice.",
+    "Name a case where talent seemed to matter most."
+   ],
+   "skill": "claim and reasons",
+   "revision_extra": "Your claim is in the first paragraph, and the last paragraph returns to it."
+  },
+  {
+   "id": "eaw-11",
+   "week": 11,
+   "type": "reflective",
+   "title": "When my world got bigger",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Circles",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "The eye is the first circle; the horizon which it forms is the second;",
+     "plain": "What you see is one circle, and the horizon around it is a bigger one; life keeps opening wider."
+    }
+   ],
+   "prompt": "Describe a moment when your world got bigger: a new place, idea or person widened your horizon.",
+   "go_deeper": "Ask what you had to give up, or unlearn, to see wider.",
+   "starters": [
+    "What did you think before that moment?",
+    "What changed right after?"
+   ],
+   "skill": "reflection on an experience",
+   "revision_extra": "The essay shows the moment itself, not only the lesson."
+  },
+  {
+   "id": "eaw-12",
+   "week": 12,
+   "type": "compare",
+   "title": "Bold or brave?",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Boldness",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "boldness is an ill keeper of promise.",
+     "plain": "Bold people often promise more than they can deliver."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Heroism",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Self-trust is the essence of heroism.",
+     "plain": "Heroism comes from trusting yourself."
+    }
+   ],
+   "prompt": "Bacon warns about boldness. Emerson praises self-trust. Compare them: when is courage wise, and when is it just showing off?",
+   "go_deeper": "Build a test a reader could use to tell the two apart.",
+   "starters": [
+    "List three bold acts, real or imagined. Which were wise?",
+    "What does each writer worry about or admire?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "You define your key words (bold, brave, wise) before you use them."
+  },
+  {
+   "id": "eaw-13",
+   "week": 13,
+   "type": "persuasive",
+   "title": "Listening and speaking",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Discourse",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Discretion of speech, is more than eloquence;",
+     "plain": "Knowing what to say, and when, matters more than speaking beautifully."
+    }
+   ],
+   "prompt": "Is being a good listener more important than being a good speaker? Argue your side.",
+   "go_deeper": "Show when the answer flips, and why your claim still holds most of the time.",
+   "starters": [
+    "Think of the best conversation you've had. Who listened, and who talked?",
+    "Which side has better examples?"
+   ],
+   "skill": "using examples as evidence",
+   "revision_extra": "Each example connects back to your claim in its own sentence."
+  },
+  {
+   "id": "eaw-14",
+   "week": 14,
+   "type": "reflective",
+   "title": "Someone from history",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "History",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "There is one mind common to all individual men.",
+     "plain": "All people share the same kind of mind, across every age."
+    }
+   ],
+   "prompt": "Pick a person from history you feel connected to. What do you share with them across the years?",
+   "go_deeper": "Reflect on one way you are clearly not like them, too.",
+   "starters": [
+    "Who comes to mind first, and why?",
+    "What did they face that you face in a smaller way?"
+   ],
+   "skill": "reflection on an idea",
+   "revision_extra": "You use at least one true, specific fact about the person."
+  },
+  {
+   "id": "eaw-15",
+   "week": 15,
+   "type": "compare",
+   "title": "Truth and comfort",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Truth",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "A mixture of a lie doth ever add pleasure.",
+     "plain": "A little untruth always makes things more pleasant."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Intellect",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "God offers to every mind its choice between truth and repose.",
+     "plain": "Everyone must choose between the truth and a comfortable rest."
+    }
+   ],
+   "prompt": "Both writers think people are tempted by comfortable beliefs over hard truths. Compare how each sees the choice, and say which choice you make most often.",
+   "go_deeper": "Decide whether a little comfort is ever worth a little untruth, and defend it.",
+   "starters": [
+    "Name a comfortable belief people hold.",
+    "Does Bacon sound amused, worried or something else? And Emerson?"
+   ],
+   "skill": "comparing tone",
+   "revision_extra": "You describe each writer's tone with one exact word and a quote."
+  },
+  {
+   "id": "eaw-16",
+   "week": 16,
+   "type": "persuasive",
+   "title": "Money and a good life",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Riches",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "I CANNOT call riches better than the baggage of virtue.",
+     "plain": "Wealth is like an army's baggage: needed, but it slows you down."
+    }
+   ],
+   "prompt": "Does money make it easier or harder to live well? Take a side.",
+   "go_deeper": "Define what living well means before you argue.",
+   "starters": [
+    "What does living well mean to you?",
+    "Which side would you argue if you had to convince a grandparent?"
+   ],
+   "skill": "defining terms",
+   "revision_extra": "Your key term is defined early and used the same way throughout."
+  },
+  {
+   "id": "eaw-17",
+   "week": 17,
+   "type": "reflective",
+   "title": "Beauty close to home",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Art",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Though we travel the world over to find the beautiful, we must carry it with us, or we find it not.",
+     "plain": "If you can't see beauty where you are, you won't find it anywhere."
+    }
+   ],
+   "prompt": "Write about something ordinary near you that you find beautiful, and why.",
+   "go_deeper": "Explain what you had to notice, or learn, before it looked beautiful.",
+   "starters": [
+    "Look around your room or street. What would you miss if it were gone?",
+    "Describe it in three exact words."
+   ],
+   "skill": "vivid detail",
+   "revision_extra": "A reader could picture the thing without a photo."
+  },
+  {
+   "id": "eaw-18",
+   "week": 18,
+   "type": "compare",
+   "title": "Young and bold",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Youth And Age",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Young men, in the conduct and manage of actions, embrace more than they can hold;",
+     "plain": "Young people take on more than they can handle."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Self-Reliance",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Whoso would be a man, must be a nonconformist.",
+     "plain": "To be your own person, you have to think for yourself."
+    }
+   ],
+   "prompt": "Bacon thinks the young rush in. Emerson urges everyone to think for themselves. Compare them: is youthful boldness a flaw or a gift?",
+   "go_deeper": "Both writers use \"man\" to mean any person, as writers of their time did. Argue whether their advice still fits everyone.",
+   "starters": [
+    "When did taking on too much go well for you, and when did it not?",
+    "Which writer would your teachers agree with?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "Transitions show the move between the two writers (\"while\", \"in contrast\", \"both\")."
+  },
+  {
+   "id": "eaw-19",
+   "week": 19,
+   "type": "persuasive",
+   "title": "Making your own luck",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Fortune",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "the mould of a man's fortune is in his own hands.",
+     "plain": "How your life turns out is mostly up to you."
+    }
+   ],
+   "prompt": "Do we make our own luck? Argue your position.",
+   "go_deeper": "Deal with the hardest counterexample: someone who did everything right and still had bad luck.",
+   "starters": [
+    "Think of a lucky break. Was any of it earned?",
+    "What would someone born with less say?"
+   ],
+   "skill": "answering the other side",
+   "revision_extra": "The counterargument is stated fairly, in words the other side would accept."
+  },
+  {
+   "id": "eaw-20",
+   "week": 20,
+   "type": "reflective",
+   "title": "Being a friend",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Friendship",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "The only reward of virtue is virtue; the only way to have a friend is to be one.",
+     "plain": "Goodness is its own reward, and to have a friend you have to be one."
+    }
+   ],
+   "prompt": "Write about a time you were a good friend to someone, or a time you wish you had been.",
+   "go_deeper": "Reflect on what friendship asked of you that you didn't expect.",
+   "starters": [
+    "Which moment do you still think about?",
+    "What would you say to that friend now?"
+   ],
+   "skill": "reflection on an experience",
+   "revision_extra": "The essay is honest about what was hard."
+  },
+  {
+   "id": "eaw-21",
+   "week": 21,
+   "type": "compare",
+   "title": "Learning from others",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Studies",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested;",
+     "plain": "Some books you sample, some you read quickly, and a few you study closely."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Self-Reliance",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Insist on yourself; never imitate.",
+     "plain": "Be yourself; don't copy others."
+    }
+   ],
+   "prompt": "Bacon tells you how to learn from books. Emerson tells you never to imitate. Compare them: how can you learn from others without copying them?",
+   "go_deeper": "Use one book, song or person that shaped you as your test case.",
+   "starters": [
+    "Which book did you chew and digest?",
+    "Where is the line between learning from someone and copying them?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "Your conclusion gives your own answer, not a summary of both."
+  },
+  {
+   "id": "eaw-22",
+   "week": 22,
+   "type": "persuasive",
+   "title": "Hard times show the truth",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Adversity",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "Certainly virtue is like precious odors, most fragrant when they are incensed, or crushed:",
+     "plain": "Goodness is like perfume: it smells strongest when it's burned or crushed."
+    }
+   ],
+   "prompt": "Do hard times show who people really are? Agree or disagree.",
+   "go_deeper": "Consider whether easy times show something true about people too.",
+   "starters": [
+    "Think of a hard time, in your life, a book or history. Who surprised you?",
+    "Is the opposite ever true?"
+   ],
+   "skill": "using examples as evidence",
+   "revision_extra": "You use two different kinds of example (your life, a book, history)."
+  },
+  {
+   "id": "eaw-23",
+   "week": 23,
+   "type": "reflective",
+   "title": "Looking back",
+   "models": [
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Spiritual Laws",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "When the act of reflection takes place in the mind, when we look at ourselves in the light of thought, we discover that our life is embosomed in beauty.",
+     "plain": "When we stop and think about our lives, we find they were more beautiful than they felt."
+    }
+   ],
+   "prompt": "Look back at an ordinary week from your past. What looks better now than it felt then?",
+   "go_deeper": "Reflect on why distance changes how we see things.",
+   "starters": [
+    "Pick a week at least a year ago. What was going on?",
+    "What small thing do you miss?"
+   ],
+   "skill": "reflection on an experience",
+   "revision_extra": "You end with something you'll do differently this week."
+  },
+  {
+   "id": "eaw-24",
+   "week": 24,
+   "type": "compare",
+   "title": "Gardens and art",
+   "models": [
+    {
+     "author": "Francis Bacon",
+     "essay": "Of Gardens",
+     "book": "Essays or Counsels, Civil and Moral",
+     "year": "1625",
+     "gutenberg": 575,
+     "read_url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "excerpt": "GOD Almighty first planted a garden. And indeed it is the purest of human pleasures.",
+     "plain": "The first garden was God's work, and gardening is the purest pleasure people have."
+    },
+    {
+     "author": "Ralph Waldo Emerson",
+     "essay": "Art",
+     "book": "Essays, First Series",
+     "year": "1841",
+     "gutenberg": 2944,
+     "read_url": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+     "excerpt": "Art is the need to create;",
+     "plain": "Art comes from a deep need to make things."
+    }
+   ],
+   "prompt": "Bacon calls a garden the purest pleasure. Emerson calls art a need. Compare them: is making something (a garden, a drawing, a song, a game) a pleasure, a need, or both?",
+   "go_deeper": "Use something you have made as evidence for your answer.",
+   "starters": [
+    "What have you made that you were proud of?",
+    "Did it feel more like fun or more like something you had to do?"
+   ],
+   "skill": "comparing two texts",
+   "revision_extra": "Each writer is quoted once, accurately, with the essay named."
+  }
+ ]
+}
